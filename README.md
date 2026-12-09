@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Shift Bidding &amp; Workforce Scheduling Banner" width="100%" />
+</p>
+
 # Awesome-Shift-Bidding-Workforce-Scheduling
 
 ## Top Shift Bidding & Workforce Scheduling Ecosystem

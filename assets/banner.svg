@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Awesome Shift Bidding &amp; Workforce Scheduling</title>
+  <desc id="bannerDesc">Curated ecosystem banner for Shift Bidding, Open Shift Marketplaces, Automated Roster Optimization, Shift Swaps, and Labor Compliance.</desc>
+
+  <defs>
+    <!-- Canvas & Surface Gradients -->
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B16"/>
+      <stop offset="50%" stop-color="#0D162B"/>
+      <stop offset="100%" stop-color="#081324"/>
+    </linearGradient>
+
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#1E293B" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="titleAccentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+
+    <linearGradient id="scrimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D1B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0C172D" stop-opacity="0.84"/>
+    </linearGradient>
+
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13203B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0B1325" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="waveFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <linearGradient id="shimmerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <linearGradient id="barEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="barIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+
+    <radialGradient id="glowLeft" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0EA5E9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowRight" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <clipPath id="canvasClip">
+      <rect x="0" y="0" width="1200" height="340" rx="18"/>
+    </clipPath>
+
+    <clipPath id="boardClip">
+      <rect x="735" y="34" width="430" height="272" rx="14"/>
+    </clipPath>
+
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <g clip-path="url(#canvasClip)">
+    <!-- ========================================================= -->
+    <!-- LAYER 1: BACKGROUND & AMBIENT GLOWS                       -->
+    <!-- ========================================================= -->
+    <g id="layer-background">
+      <rect x="0" y="0" width="1200" height="340" fill="url(#bgGrad)"/>
+      <rect x="0" y="0" width="1200" height="340" fill="url(#gridPattern)"/>
+
+      <circle cx="240" cy="110" r="240" fill="url(#glowLeft)">
+        <animate attributeName="opacity" values="0.65;1;0.65" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="960" cy="210" r="260" fill="url(#glowRight)">
+        <animate attributeName="opacity" values="0.7;1;0.7" dur="8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LAYER 2: DYNAMIC SHIFT TIMELINES, FLOWS & DEMAND GRAPH    -->
+    <!-- ========================================================= -->
+    <g id="layer-dynamic-flows">
+      <!-- Horizontal Roster Lanes -->
+      <g stroke="#334155" stroke-width="1" stroke-dasharray="5 6" opacity="0.5">
+        <line x1="20" y1="68" x2="1180" y2="68"/>
+        <line x1="20" y1="138" x2="1180" y2="138"/>
+        <line x1="20" y1="208" x2="1180" y2="208"/>
+        <line x1="20" y1="278" x2="1180" y2="278"/>
+      </g>
+
+      <!-- Sliding Shift Blocks on Background Lanes -->
+      <g opacity="0.32">
+        <rect x="-180" y="57" width="160" height="22" rx="6" fill="url(#barCyan)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="1420 0" dur="18s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="-260" y="127" width="210" height="22" rx="6" fill="url(#barEmerald)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="1520 0" dur="22s" begin="-7s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="-150" y="197" width="140" height="22" rx="6" fill="url(#barIndigo)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="1420 0" dur="16s" begin="-11s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="-220" y="267" width="190" height="22" rx="6" fill="url(#barCyan)">
+          <animateTransform attributeName="transform" type="translate" from="0 0" to="1480 0" dur="24s" begin="-4s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+
+      <!-- Glowing Bid-Routing Pulses -->
+      <g opacity="0.75">
+        <circle r="3.5" fill="#38BDF8">
+          <animateMotion path="M -20 68 L 1220 68" dur="7s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3" fill="#34D399">
+          <animateMotion path="M -20 208 L 1220 208" dur="9s" begin="-3s" repeatCount="indefinite"/>
+        </circle>
+        <circle r="3" fill="#818CF8">
+          <animateMotion path="M 1220 138 L -20 138" dur="10s" begin="-2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Background Labor Demand vs Coverage Curve -->
+      <g opacity="0.48">
+        <path d="M 30 326 L 30 296 C 140 270, 210 310, 320 278 C 430 246, 510 295, 620 264 C 680 247, 725 275, 760 282 L 760 326 Z" fill="url(#waveFill)"/>
+        <path id="demandCurve" d="M 30 296 C 140 270, 210 310, 320 278 C 430 246, 510 295, 620 264 C 680 247, 725 275, 760 282" fill="none" stroke="#22D3EE" stroke-width="2" stroke-dasharray="6 4">
+          <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="3s" repeatCount="indefinite"/>
+        </path>
+      </g>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LAYER 3: DYNAMIC SHIFT BIDDING LIVE BOARD (RIGHT SIDE)    -->
+    <!-- ========================================================= -->
+    <g id="layer-dynamic-board" clip-path="url(#boardClip)">
+      <rect x="735" y="34" width="430" height="272" rx="14" fill="url(#cardGrad)" stroke="#1E3A5F" stroke-width="1.2"/>
+
+      <!-- Board Header -->
+      <rect x="735" y="34" width="430" height="40" fill="#0F1B33" opacity="0.9"/>
+      <line x1="735" y1="74" x2="1165" y2="74" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="757" cy="54" r="4.5" fill="#10B981">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="757" cy="54" r="8" fill="#10B981" opacity="0.25">
+        <animate attributeName="r" values="4.5;10;4.5" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.35;0;0.35" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="772" y="58" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#E2E8F0" letter-spacing="0.8">LIVE SHIFT BID POOL</text>
+
+      <rect x="1050" y="43" width="98" height="22" rx="11" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45"/>
+      <text x="1099" y="58" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6EE7B7">98.4% FILLED</text>
+
+      <!-- Shift Bid Row 1 -->
+      <g transform="translate(751, 86)">
+        <rect x="0" y="0" width="398" height="58" rx="10" fill="#0E172A" stroke="#1E293B" stroke-width="1"/>
+        <rect x="0" y="0" width="4" height="58" rx="2" fill="#38BDF8"/>
+        <text x="16" y="23" font-family="Segoe UI, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">RN Care Unit • Night Shift</text>
+        <text x="16" y="42" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8">22:00 - 06:00  |  Seniority Rank #1</text>
+        <!-- Animated Progress Bar -->
+        <rect x="242" y="36" width="140" height="5" rx="2.5" fill="#1E293B"/>
+        <rect x="242" y="36" width="112" height="5" rx="2.5" fill="url(#barCyan)">
+          <animate attributeName="width" values="64;138;112;64" dur="6s" repeatCount="indefinite"/>
+        </rect>
+        <!-- Animated Bid Status Pill -->
+        <rect x="296" y="10" width="86" height="20" rx="10" fill="#0C4A6E" stroke="#38BDF8" stroke-opacity="0.5">
+          <animate attributeName="fill-opacity" values="0.7;1;0.7" dur="2.5s" repeatCount="indefinite"/>
+        </rect>
+        <text x="339" y="24" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#7DD3FC">3 BIDS LIVE</text>
+      </g>
+
+      <!-- Shift Bid Row 2 -->
+      <g transform="translate(751, 156)">
+        <rect x="0" y="0" width="398" height="58" rx="10" fill="#0E172A" stroke="#1E293B" stroke-width="1"/>
+        <rect x="0" y="0" width="4" height="58" rx="2" fill="#34D399"/>
+        <text x="16" y="23" font-family="Segoe UI, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Logistics Dispatch Lead</text>
+        <text x="16" y="42" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8">06:00 - 14:00  |  AI Solver Match</text>
+        <rect x="242" y="36" width="140" height="5" rx="2.5" fill="#1E293B"/>
+        <rect x="242" y="36" width="128" height="5" rx="2.5" fill="url(#barEmerald)">
+          <animate attributeName="width" values="90;140;118;90" dur="7s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="296" y="10" width="86" height="20" rx="10" fill="#064E3B" stroke="#34D399" stroke-opacity="0.5">
+          <animate attributeName="fill-opacity" values="0.65;1;0.65" dur="3s" repeatCount="indefinite"/>
+        </rect>
+        <text x="339" y="24" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#6EE7B7">AWARDED</text>
+      </g>
+
+      <!-- Shift Bid Row 3 -->
+      <g transform="translate(751, 226)">
+        <rect x="0" y="0" width="398" height="58" rx="10" fill="#0E172A" stroke="#1E293B" stroke-width="1"/>
+        <rect x="0" y="0" width="4" height="58" rx="2" fill="#818CF8"/>
+        <text x="16" y="23" font-family="Segoe UI, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#F1F5F9">Store Ops • Weekend Swap</text>
+        <text x="16" y="42" font-family="SFMono-Regular, Consolas, monospace" font-size="11" fill="#94A3B8">14:00 - 22:00  |  Compliance OK</text>
+        <rect x="242" y="36" width="140" height="5" rx="2.5" fill="#1E293B"/>
+        <rect x="242" y="36" width="96" height="5" rx="2.5" fill="url(#barIndigo)">
+          <animate attributeName="width" values="55;130;96;55" dur="5.5s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="296" y="10" width="86" height="20" rx="10" fill="#312E81" stroke="#818CF8" stroke-opacity="0.55">
+          <animate attributeName="fill-opacity" values="0.7;1;0.7" dur="2.2s" repeatCount="indefinite"/>
+        </rect>
+        <text x="339" y="24" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10" font-weight="700" fill="#C7D2FE">AUTO-SWAP</text>
+      </g>
+
+      <!-- Subtle Diagonal Light Sweep Across Board -->
+      <rect x="-140" y="34" width="120" height="272" fill="url(#shimmerGrad)" transform="skewX(-18)">
+        <animate attributeName="x" from="600" to="1320" dur="5.5s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+
+    <!-- ========================================================= -->
+    <!-- LAYER 4: FOREGROUND TITLE & SUBTITLE (ALWAYS ON TOP)      -->
+    <!-- ========================================================= -->
+    <g id="layer-foreground">
+      <!-- Dedicated Frosted Backdrop Panel Protecting Text Contrast -->
+      <rect x="34" y="34" width="676" height="272" rx="16" fill="url(#scrimGrad)" stroke="#1E3A5F" stroke-width="1.2"/>
+
+      <!-- Vector Emblem: Calendar + Shift Clock + Check -->
+      <g transform="translate(62, 60)">
+        <rect x="0" y="0" width="44" height="44" rx="11" fill="url(#logoGrad)"/>
+        <rect x="9" y="11" width="26" height="23" rx="4" fill="#06101E" fill-opacity="0.88"/>
+        <line x1="15" y1="8" x2="15" y2="14" stroke="#E0F2FE" stroke-width="2.4" stroke-linecap="round"/>
+        <line x1="29" y1="8" x2="29" y2="14" stroke="#E0F2FE" stroke-width="2.4" stroke-linecap="round"/>
+        <circle cx="22" cy="23.5" r="6.5" fill="none" stroke="#38BDF8" stroke-width="2"/>
+        <polyline points="22,20 22,23.5 24.8,25" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Eyebrow Label -->
+      <text x="120" y="79" font-family="SFMono-Regular, Consolas, Liberation Mono, Menlo, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.4">CURATED WORKFORCE ECOSYSTEM</text>
+      <text x="120" y="97" font-family="Segoe UI, -apple-system, Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#94A3B8">SaaS Platforms &amp; Open-Source Scheduling Stack</text>
+
+      <!-- Main Foreground Title -->
+      <text x="62" y="148" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="37" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">Awesome Shift Bidding</text>
+      <text x="62" y="191" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="35" font-weight="800" fill="url(#titleAccentGrad)" letter-spacing="-0.5">&amp; Workforce Scheduling</text>
+
+      <!-- Foreground Subtitle -->
+      <text x="62" y="227" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#CBD5E1">Open Shift Marketplaces • Automated Roster Optimization</text>
+      <text x="62" y="248" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#94A3B8">Shift Swaps, Frontline Scheduling &amp; Labor Compliance</text>
+
+      <!-- Crisp Foreground Category Pills -->
+      <g transform="translate(62, 265)">
+        <rect x="0" y="0" width="132" height="24" rx="12" fill="#0F2942" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <text x="66" y="16" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#BAE6FD">SAAS &amp; HOSTED WFM</text>
+
+        <rect x="142" y="0" width="154" height="24" rx="12" fill="#092E28" stroke="#34D399" stroke-opacity="0.45"/>
+        <text x="219" y="16" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#A7F3D0">OPEN-SOURCE SOLVERS</text>
+
+        <rect x="306" y="0" width="144" height="24" rx="12" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.45"/>
+        <text x="378" y="16" text-anchor="middle" font-family="SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#C7D2FE">ROSTER AUTOMATION</text>
+      </g>
+    </g>
+
+    <!-- Outer Frame Border -->
+    <rect x="1" y="1" width="1198" height="338" rx="17.5" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+  </g>
+</svg>
